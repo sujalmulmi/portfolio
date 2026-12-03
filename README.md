@@ -24,7 +24,7 @@ The site is deliberately not a polished professional portfolio. It reads more li
 3. **Business & Ideas** — an expandable ACCA card with education and certifications, “the day job” experience card, a “what's next” note, three exploratory case notes, and a practical toolkit
 4. **Creative Pursuits** — writing, visual experiments, and half-formed ideas on coloured sticky notes
 5. **Exploring** — places, open questions, rabbit holes, and a postcard
-6. **Say hi** — a bold cobalt block with a direct email, phone, copy-to-clipboard, and location
+6. **Say hi** — a bold cobalt block with a direct email, phone, copy-to-clipboard, location, and a cut-out contact illustration
 7. **Case note modal** — scope indicators and takeaways for each business exercise
 
 ## Structure
@@ -42,6 +42,7 @@ js/
   app.js            ACCA chips, case note modal, theme, mobile menu, contact sync, copy, footer
 assets/
   sujal-cutout.png  Transparent illustrated figure used in the hero
+  contact-figure.png  Transparent illustration used in the contact block
 ```
 
 Scripts are classic and load in dependency order: `data.js` → `effects.js` → `app.js`.
@@ -74,5 +75,5 @@ GitHub Pages redirects `www.sujalmulmi.com.np` to the apex domain. The `CNAME` f
 
 - The experience, education, certifications, skills and languages are folded into the notebook rather than presented as a separate CV page.
 - Project notes are framed as exploratory exercises and use scope indicators, not invented performance results.
-- The sketch background and section doodles are inline SVG. The only raster asset is the hero cut-out, which is an AI-generated illustration (not a photograph) and is captioned accordingly. It is hidden below 980px so the type keeps the mobile hero to itself.
-- The hero cut-out uses a transparent PNG so it sits directly on the dot-grid paper; its soft drop shadow is drawn in CSS and has a separate dark-theme value.
+- The sketch background and section doodles are inline SVG. The raster assets are the hero cut-out and the contact figure, both AI-generated illustrations (not photographs) and captioned accordingly. The hero cut-out is hidden below 980px; the contact figure reflows below the copy on narrow screens.
+- The hero cut-out uses a transparent PNG so it sits directly on the dot-grid paper; its soft drop shadow is drawn in CSS and has a separate dark-theme value. The contact figure is also a transparent PNG, keyed off its white background, so it sits directly on the cobalt block without a card.
