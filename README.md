@@ -45,6 +45,7 @@ js/
 assets/
   sujal-cutout.png  Transparent illustrated figure used in the hero
   contact-figure.png  Transparent illustration used in the contact block
+  404-detour.png    Transparent detour illustration used on the 404 page
   share-card.png    1200×630 social share preview
   apple-touch-icon.png  180×180 home-screen icon
 favicon.ico         Root icon for browsers that request /favicon.ico
