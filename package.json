@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "minify:assets": "node scripts/minify-assets.mjs"
+  },
+  "devDependencies": {
+    "lightningcss": "^1.29.2",
+    "terser": "^5.44.0"
+  }
+}

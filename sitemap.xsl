@@ -29,11 +29,11 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin" />
         <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Caveat:wght@400;500;600&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet" />
 
-        <link rel="stylesheet" href="/css/base.css" />
-        <link rel="stylesheet" href="/css/components.css" />
-        <link rel="stylesheet" href="/css/sections.css" />
-        <link rel="stylesheet" href="/css/responsive.css" />
-        <link rel="stylesheet" href="/css/sitemap.css" />
+        <link rel="stylesheet" href="/css/base.min.css" />
+        <link rel="stylesheet" href="/css/components.min.css" />
+        <link rel="stylesheet" href="/css/sections.min.css" />
+        <link rel="stylesheet" href="/css/responsive.min.css" />
+        <link rel="stylesheet" href="/css/sitemap.min.css" />
       </head>
       <body>
         <a class="skip-link" href="#directory">Skip to directory</a>
@@ -162,8 +162,8 @@
           </footer>
         </div>
 
-        <script src="/js/effects.js"></script>
-        <script src="/js/app.js"></script>
+        <script src="/js/effects.min.js"></script>
+        <script src="/js/app.min.js"></script>
       </body>
     </html>
   </xsl:template>

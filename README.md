@@ -2,7 +2,7 @@
 
 A personal, hand-drawn static site for Sujal Mulmi — ACCA Affiliate, curious about business, ideas, creativity, and the occasional existential thought.
 
-No build step or dependencies. Open `index.html` directly, or serve the folder with any static server.
+The site can be opened directly or served with any static server; deployment does not require a build step. Readable CSS and JavaScript sources are kept alongside the minified files used by the pages. After editing those sources, run `npm ci` once and `npm run minify:assets` to regenerate the minified assets.
 
 ## Design direction
 
@@ -38,10 +38,14 @@ css/
   sections.css      Navbar, hero, category cards, story sections, business/creative/exploring blocks, contact, footer
   responsive.css    Breakpoints and reduced-motion rules
   sitemap.css       XML sitemap presentation and responsive styles
+  *.min.css         Generated, minified stylesheets used by the pages
 js/
   data.js           Contact details, ACCA papers, project case notes
   effects.js        Scroll progress, active nav state, reveal observer, toast
   app.js            ACCA chips, case note modal, theme, mobile menu, contact sync, copy, footer
+  *.min.js          Generated, minified scripts used by the pages
+scripts/
+  minify-assets.mjs Generates minified CSS and JavaScript files
 assets/
   sujal-cutout.png  Transparent illustrated figure used in the hero
   contact-figure.png  Transparent illustration used in the contact block
@@ -54,7 +58,7 @@ sitemap.xml         Search-engine sitemap, styled in browsers through sitemap.xs
 404.html            Custom "this page took a detour" page
 ```
 
-Scripts are classic and load in dependency order: `data.js` → `effects.js` → `app.js`.
+Scripts are classic and load in dependency order: `data` → `effects` → `app`.
 
 ## Editing content
 
