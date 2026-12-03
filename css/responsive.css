@@ -20,6 +20,14 @@
 }
 
 @media (max-width: 980px) {
+  .hero-inner {
+    display: block;
+  }
+
+  .hero-cutout {
+    display: none;
+  }
+
   .story-grid {
     grid-template-columns: 1fr;
     gap: 28px;

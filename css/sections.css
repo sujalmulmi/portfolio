@@ -118,6 +118,10 @@
 
 .hero-inner {
   position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(190px, 18vw, 250px);
+  column-gap: clamp(24px, 4vw, 56px);
+  align-items: start;
 }
 
 .hero-main {
@@ -300,6 +304,37 @@
   stroke: var(--accent);
   stroke-width: 1.6;
   stroke-linecap: round;
+}
+
+/* Cut-out figure in the hero's right-hand margin */
+.hero-cutout {
+  position: relative;
+  margin: 190px 0 0;
+  transform: rotate(-1.8deg);
+  transform-origin: 50% 100%;
+  pointer-events: none;
+}
+
+.hero-cutout img {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(7px 9px 0 var(--accent-soft)) drop-shadow(2px 3px 0 rgba(246, 213, 92, 0.55));
+}
+
+.hero-cutout figcaption {
+  display: block;
+  margin-top: 2px;
+  padding-right: 6px;
+  color: var(--accent-2);
+  font-size: 1.12rem;
+  line-height: 1.05;
+  text-align: right;
+  transform: rotate(-3deg);
+  transform-origin: right center;
+}
+
+[data-theme="dark"] .hero-cutout img {
+  filter: drop-shadow(7px 9px 0 rgba(143, 176, 255, 0.18)) drop-shadow(2px 3px 0 rgba(240, 207, 99, 0.5));
 }
 
 /* =========================
