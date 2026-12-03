@@ -13,6 +13,7 @@
     try {
       if (localStorage.getItem("theme-pref") === "dark") {
         document.documentElement.setAttribute("data-theme", "dark");
+        document.querySelector('meta[name="theme-color"]').setAttribute("content", "#0f1715");
       }
     } catch {}
   </script>
@@ -325,14 +326,22 @@
         gap: 16px;
       }
 
+      .site-nav {
+        width: 100%;
+      }
+
       .site-nav ul {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         justify-content: flex-start;
-        gap: 2px 6px;
+        gap: 4px 6px;
       }
 
       .site-nav a {
-        padding: 7px 5px;
+        display: block;
+        padding: 8px 4px;
         font-size: 0.57rem;
+        text-align: center;
       }
 
       .error-stage {
@@ -430,8 +439,8 @@
         <img
           src="/assets/404-detour.png"
           alt="An illustrated traveler swings along a detour arrow while looking ahead through a telescope."
-          width="768"
-          height="1029"
+          width="642"
+          height="860"
           fetchpriority="high"
           decoding="async"
         />
