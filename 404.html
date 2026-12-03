@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — this page took a detour · Sujal Mulmi</title>
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#eef2ea" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+
+  <script>
+    try {
+      if (localStorage.getItem("theme-pref") === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    } catch {}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Caveat:wght@400;500;600&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #eef2ea;
+      --ink: #12201e;
+      --ink-soft: #35443f;
+      --muted: #5a6862;
+      --line: rgba(18, 32, 30, 0.18);
+      --grid-dot: rgba(18, 32, 30, 0.15);
+      --accent: #1d4ed8;
+      --accent-strong: #173ea8;
+      --accent-2: #b83a1b;
+      --highlight: #f6d55c;
+      --font-display: 'Bricolage Grotesque', 'Trebuchet MS', sans-serif;
+      --font-body: 'Instrument Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'Space Mono', 'Courier New', monospace;
+      --font-hand: 'Caveat', 'Segoe Script', cursive;
+    }
+
+    [data-theme="dark"] {
+      color-scheme: dark;
+      --paper: #0f1715;
+      --ink: #edf2ea;
+      --ink-soft: #c5d0c8;
+      --muted: #96a49c;
+      --line: rgba(237, 242, 234, 0.16);
+      --grid-dot: rgba(237, 242, 234, 0.10);
+      --accent: #8fb0ff;
+      --accent-strong: #b3c8ff;
+      --accent-2: #ff8a63;
+      --highlight: #f0cf63;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body { min-height: 100%; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: var(--font-body);
+      background-color: var(--paper);
+      background-image: radial-gradient(var(--grid-dot) 1.1px, transparent 1.2px);
+      background-size: 22px 22px;
+    }
+
+    .wrap {
+      width: min(100% - 44px, 760px);
+      margin: 0 auto;
+      padding: clamp(56px, 11vh, 120px) 0 64px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+      text-decoration: none;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      background: var(--accent-strong);
+      color: var(--highlight);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.78rem;
+      letter-spacing: 0.02em;
+      transform: rotate(-2deg);
+    }
+
+    .eyebrow {
+      margin: clamp(44px, 8vh, 80px) 0 18px;
+      color: var(--accent-strong);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(3.1rem, 9vw, 6rem);
+      line-height: 0.94;
+      letter-spacing: -0.035em;
+    }
+
+    h1 em {
+      font-style: italic;
+      color: var(--accent-2);
+      position: relative;
+      white-space: nowrap;
+    }
+
+    h1 em::after {
+      content: "";
+      position: absolute;
+      left: -3%;
+      right: -3%;
+      bottom: 0.02em;
+      height: 0.22em;
+      background: var(--highlight);
+      z-index: -1;
+      transform: rotate(-1.4deg);
+    }
+
+    .hand {
+      margin: 26px 0 0 4px;
+      font-family: var(--font-hand);
+      font-size: clamp(1.5rem, 3.4vw, 2rem);
+      color: var(--accent-2);
+      transform: rotate(-1.2deg);
+      transform-origin: left center;
+    }
+
+    .body-copy {
+      max-width: 46ch;
+      margin: 28px 0 0;
+      color: var(--ink-soft);
+      font-size: 1.02rem;
+      line-height: 1.6;
+    }
+
+    .actions { margin-top: 34px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 22px;
+      border: 1.5px solid var(--ink);
+      background: var(--accent-strong);
+      color: #f4f8ff;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      box-shadow: 5px 6px 0 var(--highlight);
+      transform: rotate(-0.6deg);
+      transition: transform 140ms ease, box-shadow 140ms ease;
+    }
+
+    .btn:hover {
+      transform: rotate(0deg) translate(-1px, -1px);
+      box-shadow: 7px 8px 0 var(--highlight);
+    }
+
+    .btn:focus-visible {
+      outline: 2px solid var(--accent-2);
+      outline-offset: 4px;
+    }
+
+    .doodle {
+      display: block;
+      margin: 44px 0 0 8px;
+      color: var(--ink-soft);
+      opacity: 0.7;
+    }
+
+    .foot {
+      margin-top: 54px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="brand" href="/">
+      <span class="brand-mark">SM</span>
+      <span>sujal mulmi</span>
+    </a>
+
+    <p class="eyebrow">404 / off the map</p>
+    <h1>This page<br>took <em>a detour.</em></h1>
+    <p class="hand">not all who wander are lost — but this link is.</p>
+
+    <p class="body-copy">
+      The page you were after doesn't exist, moved, or never made it out of the notebook.
+      The good part is still home.
+    </p>
+
+    <div class="actions">
+      <a class="btn" href="/">← back to the good part</a>
+    </div>
+
+    <svg class="doodle" width="150" height="60" viewBox="0 0 150 60" fill="none" aria-hidden="true">
+      <path d="M8 10c26 28 58 34 92 24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <path d="M86 18l20 16-18 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+
+    <p class="foot">made with curiosity, too many tabs, and a few wrong turns.</p>
+  </main>
+</body>
+</html>

@@ -43,6 +43,12 @@ js/
 assets/
   sujal-cutout.png  Transparent illustrated figure used in the hero
   contact-figure.png  Transparent illustration used in the contact block
+  share-card.png    1200×630 social share preview
+  apple-touch-icon.png  180×180 home-screen icon
+favicon.ico         Root icon for browsers that request /favicon.ico
+robots.txt          Crawl rules and sitemap pointer
+sitemap.xml         Single-page sitemap
+404.html            Custom "this page took a detour" page
 ```
 
 Scripts are classic and load in dependency order: `data.js` → `effects.js` → `app.js`.
@@ -70,6 +76,13 @@ The domain uses Cloudflare DNS with these records, set to **DNS only**:
 | `CNAME` | `www` | `sujalmulmi.github.io` |
 
 GitHub Pages redirects `www.sujalmulmi.com.np` to the apex domain. The `CNAME` file at the repository root tells Pages to serve the site on the custom domain.
+
+## Sharing and search
+
+- `index.html` carries a canonical URL plus Open Graph and Twitter card tags, using `assets/share-card.png` (1200×630) as the preview image.
+- `robots.txt` allows crawling and points at `sitemap.xml`, which lists the single page.
+- `404.html` is served by GitHub Pages for unknown URLs and keeps the zine styling, including the saved theme.
+- Raster illustrations use explicit dimensions and the below-the-fold contact figure lazy-loads.
 
 ## Notes
 
