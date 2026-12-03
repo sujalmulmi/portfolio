@@ -31,11 +31,13 @@ The site is deliberately not a polished professional portfolio. It reads more li
 
 ```
 index.html          Markup, page copy, and inline sketch SVGs
+sitemap.xsl         Browser presentation for the XML sitemap
 css/
   base.css          Design tokens, reset, dot-grid paper, grain, sketch background, typography, reveal states
   components.css    Buttons, pills, animated sketch icons, modal, toast
   sections.css      Navbar, hero, category cards, story sections, business/creative/exploring blocks, contact, footer
   responsive.css    Breakpoints and reduced-motion rules
+  sitemap.css       XML sitemap presentation and responsive styles
 js/
   data.js           Contact details, ACCA papers, project case notes
   effects.js        Scroll progress, active nav state, reveal observer, toast
@@ -47,7 +49,7 @@ assets/
   apple-touch-icon.png  180×180 home-screen icon
 favicon.ico         Root icon for browsers that request /favicon.ico
 robots.txt          Crawl rules and sitemap pointer
-sitemap.xml         Single-page sitemap
+sitemap.xml         Search-engine sitemap, styled in browsers through sitemap.xsl
 404.html            Custom "this page took a detour" page
 ```
 
@@ -81,7 +83,8 @@ GitHub Pages serves the site on `www` and redirects the apex `sujalmulmi.com.np`
 
 - `index.html` carries a canonical URL plus Open Graph and Twitter card tags, using `assets/share-card.png` (1200×630) as the preview image. A concise meta description and a short keyword list describe the site in plain language.
 - A `Person` JSON-LD block gives search engines and AI tools structured facts: name, role, location, and topics.
-- `robots.txt` allows crawling and points at `sitemap.xml`, which lists the single page.
+- `robots.txt` allows crawling and points at `sitemap.xml`, which lists the site's public pages.
+- `sitemap.xml` stays a standard XML sitemap; `sitemap.xsl` and `css/sitemap.css` provide a visual presentation in browsers.
 - `404.html` is served by GitHub Pages for unknown URLs and keeps the zine styling, including the saved theme.
 - Raster illustrations use explicit dimensions and the below-the-fold contact figure lazy-loads.
 
