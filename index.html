@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sujal Mulmi — a small corner of the internet</title>
+  <meta name="description" content="Sujal Mulmi is an ACCA Affiliate with an interest in business, ideas, creativity and the occasional existential thought." />
+  <meta name="theme-color" content="#eef2ea" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231d4ed8'/%3E%3Ctext x='16' y='22' font-family='Verdana,sans-serif' font-size='13' font-weight='700' fill='%23f6d55c' text-anchor='middle'%3ESM%3C/text%3E%3C/svg%3E" />
+
+  <script>
+    // Apply a saved dark theme before first paint.
+    try {
+      if (localStorage.getItem("theme-pref") === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+        document.querySelector('meta[name="theme-color"]').setAttribute("content", "#0f1715");
+      }
+    } catch {
+      // Keep the default theme if storage is unavailable.
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Caveat:wght@400;500;600&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#top">Skip to content</a>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Field notebook background -->
+  <div class="sketch-bg" aria-hidden="true">
+    <svg class="sketch-art" viewBox="0 0 1600 1100" preserveAspectRatio="xMidYMid slice">
+      <g class="sketch-strokes">
+        <path pathLength="1" d="M-40 150 C80 105 180 210 290 155 S450 75 560 170 S700 225 820 155"></path>
+        <path pathLength="1" d="M1110 -30 C1080 70 1190 110 1155 200 S1265 300 1225 385"></path>
+        <path pathLength="1" d="M-60 740 C70 680 130 810 260 745 S420 690 540 770"></path>
+        <path pathLength="1" d="M1140 785 C1240 720 1340 850 1450 775 S1570 705 1680 790"></path>
+        <path pathLength="1" d="M250 1040 C370 980 430 1095 570 1035 S700 975 830 1045"></path>
+        <path pathLength="1" d="M60 430 C130 400 210 440 280 405"></path>
+        <path pathLength="1" d="M1270 520 C1340 490 1420 530 1500 495"></path>
+      </g>
+
+      <g class="sketch-doodles">
+        <path class="sketch-accent" pathLength="1" d="M1325 85 v34 M1308 102 h34 M1315 92 l20 20 M1335 92 l-20 20"></path>
+        <path pathLength="1" d="M950 235 C985 200 1050 200 1085 235 C1050 270 985 270 950 235 Z"></path>
+        <circle pathLength="1" cx="1017" cy="235" r="10"></circle>
+        <path pathLength="1" d="M210 560 c35 -24 70 6 52 36 c-18 30 -66 20 -66 -14 c0 -48 70 -66 106 -30 c36 36 -6 96 -58 84"></path>
+        <path pathLength="1" d="M370 330 c80 -55 170 25 130 92 c-26 43 -88 24 -83 -18 c5 -44 66 -58 104 -24"></path>
+        <path class="sketch-accent" pathLength="1" d="M505 388 l27 7 l-12 25"></path>
+        <path pathLength="1" d="M80 900 q22 -19 44 0 t44 0 t44 0 t44 0"></path>
+        <path pathLength="1" d="M1370 875 v42 M1350 896 h40 M1356 882 l28 28 M1384 882 l-28 28"></path>
+        <path pathLength="1" d="M680 970 c-5 -26 32 -42 48 -21 c16 21 -20 37 -20 58"></path>
+        <circle class="sketch-accent" pathLength="1" cx="706" cy="1030" r="3"></circle>
+        <path pathLength="1" d="M790 1090 l58 -58 l43 58 l34 -42 l58 42"></path>
+        <path pathLength="1" d="M1460 610 c-28 0 -32 -40 -4 -40 c26 0 30 44 0 52 c-34 9 -46 -44 -10 -58"></path>
+        <path class="sketch-accent" pathLength="1" d="M180 250 l20 -18 l18 20 l-18 18 Z"></path>
+        <path pathLength="1" d="M1120 930 q30 -28 60 0 t60 0"></path>
+      </g>
+
+      <g class="sketch-notes">
+        <text x="1280" y="315" transform="rotate(-8 1280 315)">stay curious</text>
+        <text x="120" y="345" transform="rotate(7 120 345)">maybe</text>
+        <text x="520" y="980" transform="rotate(-5 520 980)">hmm</text>
+        <text x="1305" y="1010" transform="rotate(6 1305 1010)">keep going</text>
+      </g>
+    </svg>
+  </div>
+
+  <div class="site">
+
+    <!-- NAVBAR -->
+    <nav class="navbar" aria-label="Primary">
+      <div class="wrap nav-inner">
+        <a href="#top" class="brand">
+          <span class="brand-mark">SM</span>
+          <span class="brand-copy">
+            <strong>sujal mulmi</strong>
+            <small>business, ideas &amp; detours</small>
+          </span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#top" class="nav-item">Home</a></li>
+          <li><a href="#business" class="nav-item">Business</a></li>
+          <li><a href="#creative" class="nav-item">Creative</a></li>
+          <li><a href="#exploring" class="nav-item">Exploring</a></li>
+          <li><a href="#contact" class="nav-item">Say hi</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="icon-btn" id="themeToggle" type="button" title="Switch theme" aria-label="Switch to dark theme" aria-pressed="false">
+            <svg class="theme-icon theme-icon-sun" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/>
+            </svg>
+            <svg class="theme-icon theme-icon-moon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.8A8.5 8.5 0 1111.2 3a7 7 0 009.8 9.8z"/>
+            </svg>
+          </button>
+          <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 7h18M3 12h18M3 17h18"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main id="top">
+
+      <!-- HERO -->
+      <header class="hero">
+        <div class="wrap hero-inner">
+          <div class="hero-main">
+            <p class="hand hero-note">a small corner of the internet</p>
+
+            <h1>Hey, I'm <em>Sujal.</em></h1>
+
+            <div class="hero-copy">
+              <p class="hero-lead">
+                An ACCA Affiliate with an interest in business, ideas, creativity and the occasional existential thought.
+              </p>
+              <p>
+                I enjoy figuring out how things work, questioning how businesses operate, exploring ideas that might turn into something someday, and occasionally getting lost somewhere new.
+              </p>
+              <p class="hero-aside">
+                I'm not particularly interested in following a conventional path. I'd rather experiment, build things, make mistakes, and see where curiosity takes me.
+              </p>
+            </div>
+
+            <div class="hero-foot">
+              <div class="hero-facts">
+                <span class="fact">ACCA Affiliate</span>
+                <span class="fact">13/13 papers</span>
+                <span class="fact">Nakhipot / Lalitpur</span>
+              </div>
+              <span class="scroll-doodle" aria-hidden="true">
+                <svg viewBox="0 0 54 76" fill="none">
+                  <path pathLength="1" d="M27 4 C24 24 30 38 26 62"></path>
+                  <path pathLength="1" d="M14 51 L26 65 L39 49"></path>
+                </svg>
+              </span>
+            </div>
+          </div>
+
+          <div class="hero-stamp" aria-hidden="true">
+            <svg viewBox="0 0 140 140">
+              <defs>
+                <path id="stampPath" d="M70,70 m-49,0 a49,49 0 1,1 98,0 a49,49 0 1,1 -98,0" />
+              </defs>
+              <circle class="stamp-ring" cx="70" cy="70" r="34"></circle>
+              <text class="stamp-text">
+                <textPath href="#stampPath" startOffset="0">curiosity over credentials · stay lost · </textPath>
+              </text>
+              <path class="stamp-mark" d="M70 48v44M48 70h44M55 55l30 30M85 55 55 85"></path>
+            </svg>
+          </div>
+        </div>
+      </header>
+
+      <!-- THREE DOORS -->
+      <section class="categories reveal" aria-labelledby="categories-title">
+        <div class="wrap">
+          <div class="categories-head">
+            <h2 id="categories-title" class="mono">Start anywhere</h2>
+            <p class="hand">three doors, no wrong order</p>
+          </div>
+
+          <div class="category-cards">
+            <a href="#business" class="category-card">
+              <span class="cat-num mono">01</span>
+              <h2>Business <em>&amp; Ideas</em></h2>
+              <p>How things work, why they don't, and the small experiments in between.</p>
+              <span class="cat-link">
+                wander in
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 12h16M13 5l7 7-7 7"/>
+                </svg>
+              </span>
+            </a>
+
+            <a href="#creative" class="category-card">
+              <span class="cat-num mono">02</span>
+              <h2>Creative <em>Pursuits</em></h2>
+              <p>Writing, making things, and whatever else refuses to leave my head.</p>
+              <span class="cat-link">
+                take a look
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 12h16M13 5l7 7-7 7"/>
+                </svg>
+              </span>
+            </a>
+
+            <a href="#exploring" class="category-card">
+              <span class="cat-num mono">03</span>
+              <h2>Exploring</h2>
+              <p>Places, questions, rabbit holes, and the occasional unplanned detour.</p>
+              <span class="cat-link">
+                get lost
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 12h16M13 5l7 7-7 7"/>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- BUSINESS & IDEAS -->
+      <section id="business" class="section reveal">
+        <div class="wrap story-grid">
+          <aside class="section-note">
+            <span class="mono">01 / Business &amp; Ideas</span>
+            <p class="hand">the sensible-ish part</p>
+            <svg class="section-doodle doodle-star" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+              <path pathLength="1" d="M40 8v30M25 23h30M29 13l22 21M51 13L29 34"></path>
+              <path class="doodle-accent" pathLength="1" d="M19 48c9 12 34 12 43 0"></path>
+            </svg>
+          </aside>
+
+          <div class="section-body">
+            <h2 class="section-title">Business,<br><em>with questions.</em></h2>
+            <p class="section-intro">
+              I like the part before the pitch deck: figuring out what a business actually does, who it serves, and which assumption is holding the whole thing up. The ACCA part helps. So does asking slightly annoying questions.
+            </p>
+
+            <details class="formal-card">
+              <summary>
+                <span class="mono">the formal bit</span>
+                <strong>ACCA Affiliate · 13/13 papers</strong>
+                <span class="formal-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="formal-body">
+                <p>
+                  All 13 exams passed, plus the Ethics and Professional Skills Module. Useful training for reading a business. It is not the whole personality.
+                  <span class="acca-id mono">ACCA ID 5626558</span>
+                </p>
+                <div class="acca-list" id="accaList"></div>
+
+                <div class="paper-trail">
+                  <div class="trail-group">
+                    <span class="mono">also on paper</span>
+                    <ul class="trail-list">
+                      <li>
+                        <strong>Patan Multiple College</strong>
+                        <span>Bachelor of Business Studies (BBS) · in progress, 4th year</span>
+                      </li>
+                      <li>
+                        <strong>Little Angels' College</strong>
+                        <span>10+2 · 2022</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="trail-group">
+                    <span class="mono">certifications</span>
+                    <ul class="trail-list">
+                      <li>
+                        <strong>Xero Associate (Level 1)</strong>
+                        <span>completed</span>
+                      </li>
+                      <li>
+                        <strong>Xero Professional (Level 2)</strong>
+                        <span>in progress</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </details>
+
+            <article class="work-card">
+              <div class="work-head">
+                <span class="mono">the day job</span>
+                <span class="mono work-when">ongoing / 2 years</span>
+              </div>
+              <h3>Accountant &amp; bookkeeper</h3>
+              <p class="work-place">Family-owned grocery store · Nepal</p>
+              <ul class="work-list">
+                <li>Reviewed invoices, bills and financial records before posting, because a clean set of books starts with reliable documents.</li>
+                <li>Reconciled bank statements and chased the differences between the ledger and the bank until they agreed.</li>
+                <li>Managed supplier accounts and payments, checking amounts against invoices before settlement.</li>
+                <li>Prepared and filed Nepal VAT returns, with every figure backed by paperwork.</li>
+                <li>Maintained inventory in Excel, reconciling stock movements with purchases and sales while several deadlines overlapped.</li>
+              </ul>
+              <p class="hand work-note">where the textbooks met reality.</p>
+            </article>
+
+            <aside class="next-note">
+              <span class="mono">what's next</span>
+              <p>
+                A graduate accountant role with an Australian firm, learning Australian accounting practices and cloud accounting software properly — on real work, with real consequences.
+              </p>
+              <span class="hand">open to the right detour →</span>
+            </aside>
+
+            <div class="block-head">
+              <h3>Things I've poked at</h3>
+              <span class="mono">case notes / 03</span>
+            </div>
+
+            <div class="projects-grid">
+              <article class="project-card" data-project-index="0" role="button" tabindex="0">
+                <div class="project-head">
+                  <span class="mono">01 / Market notes</span>
+                  <span class="project-arrow" aria-hidden="true">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                      <path d="M5 12h14M13 6l6 6-6 6"/>
+                    </svg>
+                  </span>
+                </div>
+                <h3>A small market map</h3>
+                <p>A consumer-service idea in Nepal, taken apart: who it serves, what it replaces, and what needs testing first.</p>
+                <div class="project-foot mono"><span>open the note</span></div>
+              </article>
+
+              <article class="project-card" data-project-index="1" role="button" tabindex="0">
+                <div class="project-head">
+                  <span class="mono">02 / Unit economics</span>
+                  <span class="project-arrow" aria-hidden="true">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                      <path d="M5 12h14M13 6l6 6-6 6"/>
+                    </svg>
+                  </span>
+                </div>
+                <h3>Break-even, honestly</h3>
+                <p>Pricing and cost scenarios for a small service venture. Less about the attractive number, more about the assumptions.</p>
+                <div class="project-foot mono"><span>open the note</span></div>
+              </article>
+
+              <article class="project-card" data-project-index="2" role="button" tabindex="0">
+                <div class="project-head">
+                  <span class="mono">03 / Cash flow</span>
+                  <span class="project-arrow" aria-hidden="true">
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                      <path d="M5 12h14M13 6l6 6-6 6"/>
+                    </svg>
+                  </span>
+                </div>
+                <h3>Twelve months of cash</h3>
+                <p>A monthly cash-flow model with three scenarios, built to ask what runs out first and what changes that.</p>
+                <div class="project-foot mono"><span>open the note</span></div>
+              </article>
+            </div>
+
+            <div class="toolbox">
+              <div class="toolbox-head">
+                <h3>Tools I reach for</h3>
+                <span class="mono">the practical shelf</span>
+              </div>
+              <div class="toolbox-grid">
+                <div class="toolbox-group">
+                  <span class="mono">technical</span>
+                  <div class="tag-row">
+                    <span class="pill">Bank reconciliation</span>
+                    <span class="pill">Supplier accounts</span>
+                    <span class="pill">Nepal VAT</span>
+                    <span class="pill">Excel &amp; Word</span>
+                    <span class="pill">Xero — Associate</span>
+                    <span class="pill">Tally — familiar</span>
+                  </div>
+                </div>
+                <div class="toolbox-group">
+                  <span class="mono">how I work</span>
+                  <div class="tag-row">
+                    <span class="pill">Attention to detail</span>
+                    <span class="pill">Analytical thinking</span>
+                    <span class="pill">Creative problem-solving</span>
+                    <span class="pill">Quick learner</span>
+                    <span class="pill">Multitasking under pressure</span>
+                    <span class="pill">Clear communication</span>
+                  </div>
+                </div>
+                <div class="toolbox-group">
+                  <span class="mono">languages</span>
+                  <div class="tag-row">
+                    <span class="pill">Nepali — native</span>
+                    <span class="pill">English — fluent</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CREATIVE PURSUITS -->
+      <section id="creative" class="section reveal">
+        <div class="wrap story-grid">
+          <aside class="section-note">
+            <span class="mono">02 / Creative Pursuits</span>
+            <p class="hand">the less measurable shelf</p>
+            <svg class="section-doodle doodle-eye" viewBox="0 0 100 60" fill="none" aria-hidden="true">
+              <path pathLength="1" d="M5 30C25 5 75 5 95 30 75 55 25 55 5 30Z"></path>
+              <circle pathLength="1" cx="50" cy="30" r="10"></circle>
+              <path class="doodle-accent" pathLength="1" d="M50 12v-7M50 55v-7"></path>
+            </svg>
+          </aside>
+
+          <div class="section-body">
+            <h2 class="section-title">The less<br><em>measurable shelf.</em></h2>
+            <p class="section-intro">
+              The things I make when nobody asks for a deliverable. Some of it is writing. Some of it is visual. Some of it is just an idea that refuses to leave.
+            </p>
+
+            <div class="sticky-grid">
+              <article class="sticky-card note-yellow">
+                <div class="sticky-icon">
+                  <svg class="draw-icon" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24" aria-hidden="true">
+                    <path pathLength="1" d="M5 4h14v16H5z"></path>
+                    <path pathLength="1" d="M8 8h8M8 12h8M8 16h5"></path>
+                  </svg>
+                </div>
+                <h3>Writing</h3>
+                <p>Notes on business, people, and the strange bits of ordinary life. Half essay, half thinking out loud. Not a newsletter yet.</p>
+                <span class="hand sticky-note">still figuring out the voice</span>
+              </article>
+
+              <article class="sticky-card note-blue">
+                <div class="sticky-icon">
+                  <svg class="draw-icon" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24" aria-hidden="true">
+                    <path pathLength="1" d="M12 3l2.4 5.4L20 11l-5.6 2.6L12 19l-2.4-5.4L4 11l5.6-2.6z"></path>
+                    <path class="doodle-accent" pathLength="1" d="M18 4v5M20.5 6.5h-5"></path>
+                  </svg>
+                </div>
+                <h3>Visual experiments</h3>
+                <p>Type, layout, little web things, and sketchy SVGs like the ones drifting behind this page. This site is one of them.</p>
+                <span class="hand sticky-note">make first, explain later</span>
+              </article>
+
+              <article class="sticky-card note-peach">
+                <div class="sticky-icon">
+                  <svg class="draw-icon" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24" aria-hidden="true">
+                    <path pathLength="1" d="M9 8h6M8 12h8M9 16h6"></path>
+                    <path pathLength="1" d="M12 3a9 9 0 100 18 9 9 0 000-18z"></path>
+                    <path class="doodle-accent" pathLength="1" d="M19 3l-3 3"></path>
+                  </svg>
+                </div>
+                <h3>Half-formed ideas</h3>
+                <p>Names, concepts, and “what if” notes. Some may become something. Most are allowed to stay weird.</p>
+                <span class="hand sticky-note">a drawer full of maybes</span>
+              </article>
+            </div>
+
+            <p class="hand aside-note">nothing here is finished, and that's sort of the point →</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPLORING -->
+      <section id="exploring" class="section reveal">
+        <div class="wrap story-grid">
+          <aside class="section-note">
+            <span class="mono">03 / Exploring</span>
+            <p class="hand">no agenda, mostly</p>
+            <svg class="section-doodle doodle-compass" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+              <circle pathLength="1" cx="40" cy="40" r="27"></circle>
+              <path pathLength="1" d="M40 8v8M40 64v8M8 40h8M64 40h8"></path>
+              <path class="doodle-accent" pathLength="1" d="M51 29L44 44l-15 7 7-15z"></path>
+            </svg>
+          </aside>
+
+          <div class="section-body">
+            <h2 class="section-title">Curiosity,<br><em>without a KPI.</em></h2>
+            <p class="section-intro">
+              This is where I keep the places, questions and rabbit holes that don't fit anywhere else. No productivity system. No five-year plan. Just things worth following for a while.
+            </p>
+
+            <div class="explore-grid">
+              <div class="explore-list">
+                <article class="explore-item">
+                  <span class="mono">01</span>
+                  <div>
+                    <h3>Getting lost somewhere new</h3>
+                    <p>A city, a street, a conversation that goes off-script. Preferably with no agenda and a loose plan to get back.</p>
+                  </div>
+                </article>
+
+                <article class="explore-item">
+                  <span class="mono">02</span>
+                  <div>
+                    <h3>Questions that stay</h3>
+                    <p>Why do businesses behave the way they do? Why do people? What makes an idea stick, and what makes it quietly disappear?</p>
+                  </div>
+                </article>
+
+                <article class="explore-item">
+                  <span class="mono">03</span>
+                  <div>
+                    <h3>Rabbit holes</h3>
+                    <p>Design, psychology, culture, systems, and whatever the algorithm regretfully shows me at 1 a.m.</p>
+                  </div>
+                </article>
+              </div>
+
+              <aside class="postcard">
+                <span class="postcard-stamp" aria-hidden="true">NP</span>
+                <div class="postcard-top">
+                  <span class="mono">postcard from nowhere in particular</span>
+                </div>
+                <blockquote>The plan is to stay curious enough to keep changing the plan.</blockquote>
+                <p class="hand">currently: somewhere between a map and a detour</p>
+              </aside>
+            </div>
+
+            <div class="curious-block">
+              <span class="mono">currently curious about</span>
+              <div class="tag-row">
+                <span class="pill">small businesses in Nepal</span>
+                <span class="pill">why some ideas spread</span>
+                <span class="pill">good typography</span>
+                <span class="pill">the psychology of pricing</span>
+                <span class="pill">places I haven't been</span>
+                <span class="pill">people who build quietly</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section contact-section reveal">
+        <div class="wrap story-grid">
+          <aside class="section-note">
+            <span class="mono">04 / Say hi</span>
+            <p class="hand">no pitch deck needed</p>
+            <svg class="section-doodle doodle-heart" viewBox="0 0 90 70" fill="none" aria-hidden="true">
+              <path pathLength="1" d="M45 60C20 43 8 31 10 20c2-10 15-14 23-5l12 14 12-14c8-9 21-5 23 5 2 11-10 23-35 40z"></path>
+              <path class="doodle-accent" pathLength="1" d="M28 18c-8 3-12 12-7 20"></path>
+            </svg>
+          </aside>
+
+          <div class="section-body">
+            <h2 class="section-title">Send a thought,<br><em>not a pitch.</em></h2>
+            <p class="section-intro">
+              If you're building something, questioning something, or just want to compare notes, email me. I'm open to conversations, collaborations, and interesting detours.
+            </p>
+
+            <a class="contact-email" id="contactEmailLink" href="mailto:sujalmulmi7@gmail.com">
+              <span id="contactEmailText">sujalmulmi7@gmail.com</span>
+              <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 12h16M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+
+            <div class="contact-meta">
+              <button class="copy-chip" id="copyEmailBtn" type="button">
+                <span>copy email</span>
+                <span class="copy-chip-label mono">click</span>
+              </button>
+              <a class="contact-phone" id="contactPhoneLink" href="tel:+9779749871057">
+                <span id="contactPhoneText">+977 9749871057</span>
+              </a>
+            </div>
+
+            <p class="mono contact-location">
+              <span id="contactLocation">Nakhipot, Lalitpur, Nepal</span> · replies slower than I'd like, but I do reply
+            </p>
+
+            <p class="hand contact-note">say hi, send a link, or tell me I'm wrong about something. all welcome.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="wrap footer-inner">
+        <span>© <span id="year"></span> Sujal Mulmi</span>
+        <span>made with curiosity, too many tabs, and a few wrong turns.</span>
+        <a href="#top">back to top ↑</a>
+      </div>
+    </footer>
+
+    <!-- CASE NOTE MODAL -->
+    <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-box">
+        <div class="modal-top">
+          <div>
+            <span class="mono" id="modalTag">Case note</span>
+            <h3 class="modal-title" id="modalTitle"></h3>
+          </div>
+          <button class="icon-btn" id="modalClose" type="button" aria-label="Close case note">✕</button>
+        </div>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="chart-bars" id="modalChart"></div>
+        <p class="modal-outcome" id="modalOutcome"></p>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Notification</div>
+
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/effects.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+# Sujal Mulmi — a small corner of the internet
+
+A personal, hand-drawn static site for Sujal Mulmi — ACCA Affiliate, curious about business, ideas, creativity, and the occasional existential thought.
+
+No build step or dependencies. Open `index.html` directly, or serve the folder with any static server.
+
+## Design direction
+
+The site is deliberately not a polished professional portfolio. It reads more like a field notebook or a small zine. The cool dot-grid paper, cobalt ink, and highlighter marks replace the warm editorial palette and serif styling of a conventional portfolio:
+
+- Cool paper with a faint dot grid, deep ink text, cobalt ink, vermillion annotations, and highlighter-yellow marks
+- Bricolage Grotesque display type, Instrument Sans body copy, Space Mono metadata, and Caveat margin notes
+- A fixed, hand-drawn SVG background with stars, eyes, spirals, arrows, and half-finished notes
+- Cut-paper cards, hard offset shadows, rough rules, coloured tabs, and slightly crooked rotations
+- Coloured sticky notes for the creative pursuits, and a bold cobalt contact block
+- Small sketch icons that draw themselves as sections reveal
+- Light theme by default, with a persisted dark theme
+- Full `prefers-reduced-motion` support
+
+## Page structure
+
+1. **Hero** — the personal introduction, ACCA status, location, a tilted “curiosity over credentials” stamp, and a note that this is a small corner of the internet
+2. **Three ways in** — Business & Ideas, Creative Pursuits, Exploring
+3. **Business & Ideas** — an expandable ACCA card with education and certifications, “the day job” experience card, a “what's next” note, three exploratory case notes, and a practical toolkit
+4. **Creative Pursuits** — writing, visual experiments, and half-formed ideas on coloured sticky notes
+5. **Exploring** — places, open questions, rabbit holes, and a postcard
+6. **Say hi** — a bold cobalt block with a direct email, phone, copy-to-clipboard, and location
+7. **Case note modal** — scope indicators and takeaways for each business exercise
+
+## Structure
+
+```
+index.html          Markup, page copy, and inline sketch SVGs
+css/
+  base.css          Design tokens, reset, dot-grid paper, grain, sketch background, typography, reveal states
+  components.css    Buttons, pills, animated sketch icons, modal, toast
+  sections.css      Navbar, hero, category cards, story sections, business/creative/exploring blocks, contact, footer
+  responsive.css    Breakpoints and reduced-motion rules
+js/
+  data.js           Contact details, ACCA papers, project case notes
+  effects.js        Scroll progress, active nav state, reveal observer, toast
+  app.js            ACCA chips, case note modal, theme, mobile menu, contact sync, copy, footer
+```
+
+Scripts are classic and load in dependency order: `data.js` → `effects.js` → `app.js`.
+
+## Editing content
+
+- **Page copy, section headings, notes, pills, and sketches:** `index.html`
+- **Contact details, ACCA papers, project case notes:** `js/data.js`
+- **Colors, fonts, spacing, and theme tokens:** `css/base.css`
+
+`CONTACT` in `js/data.js` syncs the email, phone and location into the page on load. Update the fallback text and links in `index.html` too so they stay correct if JavaScript is disabled.
+
+## Notes
+
+- The experience, education, certifications, skills and languages are folded into the notebook rather than presented as a separate CV page.
+- Project notes are framed as exploratory exercises and use scope indicators, not invented performance results.
+- The sketch background and section doodles are inline SVG, so there are no image assets to manage.
