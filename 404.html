@@ -73,6 +73,31 @@
       padding: clamp(34px, 6vh, 64px) 0 32px;
     }
 
+    .skip-link {
+      position: fixed;
+      top: 12px;
+      left: 12px;
+      z-index: 10;
+      padding: 10px 14px;
+      background: var(--highlight);
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      transform: translateY(-160%);
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .page-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
     .brand {
       display: inline-flex;
       align-items: center;
@@ -97,6 +122,39 @@
       font-size: 0.78rem;
       letter-spacing: 0.02em;
       transform: rotate(-2deg);
+    }
+
+    .site-nav ul {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .site-nav a {
+      display: inline-block;
+      padding: 7px 8px;
+      color: var(--muted);
+      font-family: var(--font-mono);
+      font-size: 0.59rem;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .site-nav a:hover {
+      color: var(--ink);
+      background: linear-gradient(transparent 52%, var(--highlight) 52%, var(--highlight) 92%, transparent 92%);
+    }
+
+    .site-nav a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
     }
 
     .eyebrow {
@@ -261,6 +319,22 @@
         padding: 28px 0 24px;
       }
 
+      .page-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .site-nav ul {
+        justify-content: flex-start;
+        gap: 2px 6px;
+      }
+
+      .site-nav a {
+        padding: 7px 5px;
+        font-size: 0.57rem;
+      }
+
       .error-stage {
         display: flex;
         min-height: 0;
@@ -310,11 +384,26 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#error-title">Skip to error message</a>
+
   <main class="wrap">
-    <a class="brand" href="/">
-      <span class="brand-mark">SM</span>
-      <span>sujal mulmi</span>
-    </a>
+    <header class="page-header">
+      <a class="brand" href="/">
+        <span class="brand-mark">SM</span>
+        <span>sujal mulmi</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Site">
+        <ul>
+          <li><a href="/#top">Home</a></li>
+          <li><a href="/#business">Business</a></li>
+          <li><a href="/#creative">Creative</a></li>
+          <li><a href="/#exploring">Exploring</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a href="/sitemap.xml">Site map</a></li>
+        </ul>
+      </nav>
+    </header>
 
     <div class="error-stage">
       <section class="error-copy" aria-labelledby="error-title">
