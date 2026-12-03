@@ -79,7 +79,8 @@ GitHub Pages serves the site on `www` and redirects the apex `sujalmulmi.com.np`
 
 ## Sharing and search
 
-- `index.html` carries a canonical URL plus Open Graph and Twitter card tags, using `assets/share-card.png` (1200×630) as the preview image.
+- `index.html` carries a canonical URL plus Open Graph and Twitter card tags, using `assets/share-card.png` (1200×630) as the preview image. A concise meta description and a short keyword list describe the site in plain language.
+- A `Person` JSON-LD block gives search engines and AI tools structured facts: name, role, location, and topics.
 - `robots.txt` allows crawling and points at `sitemap.xml`, which lists the single page.
 - `404.html` is served by GitHub Pages for unknown URLs and keeps the zine styling, including the saved theme.
 - Raster illustrations use explicit dimensions and the below-the-fold contact figure lazy-loads.
