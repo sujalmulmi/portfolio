@@ -10,8 +10,8 @@
       <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Site map — Sujal Mulmi</title>
-        <meta name="description" content="A visual guide to the pages on Sujal Mulmi's website." />
+        <title>Portfolio Site Map | Sujal Mulmi</title>
+        <meta name="description" content="Explore Sujal Mulmi's portfolio, including business, creative work, and personal interests." />
         <meta name="theme-color" content="#eef2ea" />
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
@@ -81,23 +81,23 @@
               <div class="wrap map-hero-inner">
                 <div class="map-heading">
                   <p class="mono map-eyebrow"><a href="/">Home</a><span aria-hidden="true"> / </span>Site map</p>
-                  <h1>A little map<br />for <em>getting around.</em></h1>
-                  <p class="map-intro">A quick guide to the pages on this site. Start at the front door, then follow whatever catches your eye.</p>
+                  <h1>Explore the<br /><em>portfolio.</em></h1>
+                  <p class="map-intro">A guide to Sujal Mulmi's work, interests, and ways to get in touch.</p>
                 </div>
                 <div class="map-stamp" aria-label="Number of pages listed">
                   <span class="mono">pages on<br />this site</span>
                   <strong><xsl:value-of select="count(sm:urlset/sm:url)" /></strong>
                   <span class="mono">to explore</span>
                 </div>
-                <p class="hand map-margin-note">no compass needed →</p>
+                <p class="hand map-margin-note">A clear path through the site →</p>
               </div>
             </header>
 
             <section class="map-directory" aria-labelledby="directory-title">
               <div class="wrap">
                 <div class="map-section-head">
-                  <h2 id="directory-title" class="mono">The notebook, page by page</h2>
-                  <span class="mono map-count">URLS / <xsl:value-of select="format-number(count(sm:urlset/sm:url), '00')" /></span>
+                  <h2 id="directory-title" class="mono">Portfolio directory</h2>
+                  <span class="mono map-count">PAGES / <xsl:value-of select="format-number(count(sm:urlset/sm:url), '00')" /></span>
                 </div>
 
                 <div class="map-grid map-record-list" aria-label="Pages in this sitemap">
@@ -109,21 +109,21 @@
                       </div>
                       <h3>
                         <xsl:choose>
-                          <xsl:when test="sm:loc = 'https://www.sujalmulmi.com.np/'">The front cover</xsl:when>
-                          <xsl:otherwise>Another place to visit</xsl:otherwise>
+                          <xsl:when test="sm:loc = 'https://www.sujalmulmi.com.np/'">Portfolio home</xsl:when>
+                          <xsl:otherwise>Portfolio page</xsl:otherwise>
                         </xsl:choose>
                       </h3>
-                      <p>A small corner of the internet for business, ideas, creative pursuits, and the occasional detour.</p>
+                      <p>An introduction to Sujal Mulmi, with sections on business, finance, creative work, and personal interests.</p>
                       <a class="map-entry-url" href="{sm:loc}"><xsl:value-of select="sm:loc" /></a>
                       <div class="map-entry-meta">
                         <xsl:if test="sm:lastmod">
                           <span><span class="mono">Last updated</span><strong><xsl:value-of select="sm:lastmod" /></strong></span>
                         </xsl:if>
                         <xsl:if test="sm:changefreq">
-                          <span><span class="mono">Updates</span><strong><xsl:value-of select="sm:changefreq" /></strong></span>
+                          <span><span class="mono">Update frequency</span><strong><xsl:value-of select="sm:changefreq" /></strong></span>
                         </xsl:if>
                         <xsl:if test="sm:priority">
-                          <span><span class="mono">Priority</span><strong><xsl:value-of select="sm:priority" /></strong></span>
+                          <span><span class="mono">Search priority</span><strong><xsl:value-of select="sm:priority" /></strong></span>
                         </xsl:if>
                       </div>
                     </article>
@@ -132,19 +132,19 @@
 
                 <div class="map-bottom">
                   <div class="map-contact">
-                    <span class="mono">A few ways in</span>
+                    <span class="mono">Explore further</span>
                     <div>
-                      <h3>One page. Plenty to wander into.</h3>
-                      <p>Business, creative pursuits, exploring, or just saying hello.</p>
+                      <h3>Discover the portfolio</h3>
+                      <p>Explore business, creative work, and personal interests, or get in touch.</p>
                     </div>
-                    <a class="btn btn-primary" href="/#top">Visit the notebook <span aria-hidden="true">↗</span></a>
+                    <a class="btn btn-primary" href="/#top">View portfolio <span aria-hidden="true">↗</span></a>
                   </div>
 
                   <a class="xml-link" href="/#contact">
                     <span class="xml-icon mono" aria-hidden="true">SM</span>
                     <span>
-                      <strong>Have a question or an idea?</strong>
-                      <small>Say hi to Sujal</small>
+                      <strong>Enquiries and collaboration</strong>
+                      <small>Contact Sujal</small>
                     </span>
                     <span class="map-arrow" aria-hidden="true">↗</span>
                   </a>
@@ -156,8 +156,8 @@
           <footer>
             <div class="wrap footer-inner">
               <span>© <span id="year"></span> Sujal Mulmi</span>
-              <span>made with curiosity, too many tabs, and a few wrong turns.</span>
-              <a href="/">back to the notebook ↑</a>
+              <span>A personal portfolio by Sujal Mulmi.</span>
+              <a href="/">return to home ↑</a>
             </div>
           </footer>
         </div>
