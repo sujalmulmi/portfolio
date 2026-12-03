@@ -52,6 +52,22 @@ Scripts are classic and load in dependency order: `data.js` → `effects.js` →
 
 `CONTACT` in `js/data.js` syncs the email, phone and location into the page on load. Update the fallback text and links in `index.html` too so they stay correct if JavaScript is disabled.
 
+## Deployment
+
+The site is published with GitHub Pages from the `main` branch at `https://sujalmulmi.com.np`.
+
+The domain uses Cloudflare DNS with these records, set to **DNS only**:
+
+| Type | Name | Value |
+| --- | --- | --- |
+| `A` | `@` | `185.199.108.153` |
+| `A` | `@` | `185.199.109.153` |
+| `A` | `@` | `185.199.110.153` |
+| `A` | `@` | `185.199.111.153` |
+| `CNAME` | `www` | `sujalmulmi.github.io` |
+
+GitHub Pages redirects `www.sujalmulmi.com.np` to the apex domain. The `CNAME` file at the repository root tells Pages to serve the site on the custom domain.
+
 ## Notes
 
 - The experience, education, certifications, skills and languages are folded into the notebook rather than presented as a separate CV page.
