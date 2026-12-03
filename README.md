@@ -63,7 +63,7 @@ Scripts are classic and load in dependency order: `data.js` → `effects.js` →
 
 ## Deployment
 
-The site is published with GitHub Pages from the `main` branch at `https://sujalmulmi.com.np`.
+The site is published with GitHub Pages from the `main` branch at `https://www.sujalmulmi.com.np`.
 
 The domain uses Cloudflare DNS with these records, set to **DNS only**:
 
@@ -75,7 +75,7 @@ The domain uses Cloudflare DNS with these records, set to **DNS only**:
 | `A` | `@` | `185.199.111.153` |
 | `CNAME` | `www` | `sujalmulmi.github.io` |
 
-GitHub Pages redirects `www.sujalmulmi.com.np` to the apex domain. The `CNAME` file at the repository root tells Pages to serve the site on the custom domain.
+GitHub Pages serves the site on `www` and redirects the apex `sujalmulmi.com.np` to `www.sujalmulmi.com.np`. The `CNAME` file at the repository root tells Pages to serve the site on the custom domain.
 
 ## Sharing and search
 
