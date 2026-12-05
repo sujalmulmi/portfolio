@@ -69,7 +69,68 @@
   <link rel="stylesheet" href="css/sections.min.css" />
   <link rel="stylesheet" href="css/responsive.min.css" />
 </head>
-<body>
+<body class="page-loading">
+
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-label="Loading Sujal's website">
+    <svg class="loader-backdrop" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g class="loader-sketches">
+        <path d="M-40 170 C130 80 250 250 420 155 S670 90 820 180 S1070 270 1240 145 S1450 90 1640 170"></path>
+        <path d="M-30 660 C170 570 310 760 480 660 S760 550 930 680 S1240 790 1640 620"></path>
+        <path d="M80 300 q70 -48 140 0 t140 0"></path>
+        <path d="M1180 300 q55 -40 110 0 t110 0"></path>
+        <path d="M120 750 c55 -34 96 34 54 74 c-42 40 -94 -22 -58 -64"></path>
+        <path d="M1390 720 q24 -54 48 0 t48 0"></path>
+        <path class="loader-sketch-accent" d="M175 115 v48 M151 139 h48 M158 122 l34 34 M192 122 l-34 34"></path>
+        <path class="loader-sketch-accent" d="M1400 155 v52 M1374 181 h52 M1381 164 l38 34 M1419 164 l-38 34"></path>
+        <path d="M1320 520 c-28 -5 -42 -38 -18 -58 c26 -22 70 6 58 40 c-10 30 -54 38 -72 12"></path>
+        <path d="M280 500 c20 -34 60 -24 64 8 c4 36 -46 52 -70 24 c-24 -28 12 -62 42 -62"></path>
+        <path d="M1050 820 l44 -44 l34 44 l28 -34"></path>
+      </g>
+      <g class="loader-margin-notes">
+        <text x="112" y="205" transform="rotate(-8 112 205)">maybe...</text>
+        <text x="1320" y="255" transform="rotate(7 1320 255)">stay curious</text>
+        <text x="145" y="610" transform="rotate(5 145 610)">hmm</text>
+        <text x="1240" y="790" transform="rotate(-5 1240 790)">keep going</text>
+      </g>
+    </svg>
+    <div class="loader-notebook" aria-hidden="true">
+      <div class="loader-book">
+        <div class="loader-book-spread">
+          <div class="loader-book-page loader-book-left">
+            <span class="loader-page-label">field notes / 01</span>
+            <span class="loader-page-scribble">ideas begin<br>somewhere...</span>
+            <span class="loader-page-number">01</span>
+          </div>
+          <div class="loader-book-page loader-book-right">
+            <span class="loader-page-label">a small corner of the internet</span>
+            <span class="loader-book-title">Sujal's<br>notebook</span>
+            <svg class="loader-doodle" viewBox="0 0 180 38" fill="none">
+              <path pathLength="1" d="M4 27c26-18 44 11 68-2 20-11 38 10 57-1 12-7 28-5 47-14"></path>
+              <path class="loader-doodle-star" pathLength="1" d="M158 8v16M150 16h16M153 11l10 10M163 11l-10 10"></path>
+            </svg>
+            <span class="loader-page-number">02</span>
+          </div>
+        </div>
+        <div class="loader-book-cover">
+          <div class="loader-cover-face">
+            <span class="loader-cover-mark">SM</span>
+            <span class="loader-cover-rule"></span>
+            <span class="loader-cover-title">FIELD<br>NOTES</span>
+            <span class="loader-cover-byline">by Sujal Mulmi</span>
+            <span class="loader-cover-corner">vol. 01</span>
+          </div>
+          <div class="loader-cover-inside"></div>
+        </div>
+      </div>
+      <span class="loader-caption">opening field notes</span>
+    </div>
+  </div>
+  <noscript>
+    <style>
+      .page-loader { display: none !important; }
+      .page-loading { overflow: auto !important; }
+    </style>
+  </noscript>
 
   <a class="skip-link" href="#top">Skip to content</a>
 
