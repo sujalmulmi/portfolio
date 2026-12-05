@@ -206,7 +206,61 @@ function initFooter() {
   if (year) year.textContent = new Date().getFullYear();
 }
 
+function initPageLoader() {
+  const loader = document.getElementById("pageLoader");
+  if (!loader) return;
+
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const startedAt = Date.now();
+  let finished = false;
+
+  const finish = () => {
+    if (finished) return;
+    finished = true;
+
+    const revealSite = () => {
+      if (reduceMotion) {
+        loader.remove();
+        document.body.classList.remove("page-loading");
+        document.body.removeAttribute("aria-busy");
+        return;
+      }
+
+      const coverOpenDelay = Math.max(0, 1400 - (Date.now() - startedAt));
+      window.setTimeout(() => {
+        loader.classList.add("is-entering");
+
+        window.setTimeout(() => {
+          loader.classList.add("is-leaving");
+          document.body.classList.remove("page-loading");
+
+          window.setTimeout(() => {
+            loader.remove();
+            document.body.removeAttribute("aria-busy");
+          }, 800);
+        }, 850);
+      }, coverOpenDelay);
+    };
+
+    const paintReady = () => new Promise((resolve) => {
+      window.requestAnimationFrame(() => window.requestAnimationFrame(resolve));
+    });
+
+    const fontsReady = document.fonts ? document.fonts.ready : Promise.resolve();
+    fontsReady.then(paintReady).then(revealSite);
+  };
+
+  document.body.setAttribute("aria-busy", "true");
+
+  if (document.readyState === "complete") {
+    finish();
+  } else {
+    window.addEventListener("load", finish, { once: true });
+  }
+}
+
 document.addEventListener("DOMContentLoaded", () => {
+  initPageLoader();
   initScrollProgress();
   initRevealObserver();
 
