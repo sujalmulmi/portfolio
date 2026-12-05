@@ -14,6 +14,8 @@ The site is deliberately not a polished professional portfolio. It reads more li
 - Cut-paper cards, hard offset shadows, rough rules, coloured tabs, and slightly crooked rotations
 - Coloured sticky notes for the creative pursuits, and a bold cobalt contact block
 - Small sketch icons that draw themselves as sections reveal
+- A book-opening loader that waits for page and font readiness, then zooms into the notebook before revealing the site
+- Handwritten margin notes that change with the active section
 - Light theme by default, with a persisted dark theme
 - Full `prefers-reduced-motion` support
 
@@ -33,7 +35,7 @@ The site is deliberately not a polished professional portfolio. It reads more li
 index.html          Markup, page copy, and inline sketch SVGs
 sitemap.xsl         Browser presentation for the XML sitemap
 css/
-  base.css          Design tokens, reset, dot-grid paper, grain, sketch background, typography, reveal states
+  base.css          Design tokens, reset, dot-grid paper, grain, sketch background, loader, typography, reveal states
   components.css    Buttons, pills, animated sketch icons, modal, toast
   sections.css      Navbar, hero, category cards, story sections, business/creative/exploring blocks, contact, footer
   responsive.css    Breakpoints and reduced-motion rules
@@ -41,8 +43,8 @@ css/
   *.min.css         Generated, minified stylesheets used by the pages
 js/
   data.js           Contact details, ACCA papers, project case notes
-  effects.js        Scroll progress, active nav state, reveal observer, toast
-  app.js            ACCA chips, case note modal, theme, mobile menu, contact sync, copy, footer
+  effects.js        Scroll progress, active nav state, section-aware margin notes, reveal observer, toast
+  app.js            Notebook loader, ACCA chips, case note modal, theme, mobile menu, contact sync, copy, footer
   *.min.js          Generated, minified scripts used by the pages
 scripts/
   minify-assets.mjs Generates minified CSS and JavaScript files
