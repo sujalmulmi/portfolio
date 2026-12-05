@@ -246,7 +246,14 @@ function initPageLoader() {
       window.requestAnimationFrame(() => window.requestAnimationFrame(resolve));
     });
 
-    const fontsReady = document.fonts ? document.fonts.ready : Promise.resolve();
+    const fontsReady = document.fonts
+      ? Promise.race([
+        document.fonts.ready.catch((error) => {
+          console.warn("Page font readiness check failed; continuing with fallback fonts.", error);
+        }),
+        new Promise((resolve) => window.setTimeout(resolve, 1500))
+      ])
+      : Promise.resolve();
     fontsReady.then(paintReady).then(revealSite);
   };
 
