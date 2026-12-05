@@ -8,10 +8,36 @@ function initScrollProgress() {
   const progressEl = document.getElementById("scrollProgress");
   const sections = [...document.querySelectorAll("main section[id]")];
   const navItems = [...document.querySelectorAll(".nav-item")];
+  const marginNotes = [...document.querySelectorAll(".sketch-notes text")];
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const notesBySection = {
+    home: ["stay curious", "maybe", "hmm", "keep going"],
+    business: ["check twice", "follow the why", "numbers tell stories", "look closer"],
+    creative: ["make a mark", "try another line", "keep it odd", "hmm, maybe"],
+    exploring: ["take the long way", "off the map", "keep wandering", "look around"],
+    contact: ["leave a note", "say hello", "your turn", "over to you"]
+  };
 
   if (!progressEl) return;
 
   let ticking = false;
+  let notesSection = "home";
+
+  function updateMarginNotes(section) {
+    if (prefersReducedMotion || section === notesSection || !marginNotes.length) return;
+
+    notesSection = section;
+    const notes = notesBySection[section] || notesBySection.home;
+
+    marginNotes.forEach((note, index) => {
+      note.classList.remove("note-updated");
+      note.textContent = notes[index];
+    });
+
+    window.requestAnimationFrame(() => {
+      marginNotes.forEach((note) => note.classList.add("note-updated"));
+    });
+  }
 
   function update() {
     const scrollTop = window.scrollY;
@@ -31,6 +57,7 @@ function initScrollProgress() {
       link.classList.toggle("active", isActive);
     });
 
+    updateMarginNotes(currentSection || "home");
     ticking = false;
   }
 
