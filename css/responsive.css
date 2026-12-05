@@ -382,6 +382,38 @@
     scroll-behavior: auto;
   }
 
+  .site,
+  .page-loading .site {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .loader-book {
+    animation: none;
+  }
+
+  .loader-book-cover,
+  .loader-doodle path,
+  .loader-sketches path,
+  .loader-margin-notes text {
+    animation: none;
+  }
+
+  .loader-doodle path,
+  .loader-sketches path {
+    stroke-dashoffset: 0;
+  }
+
+  .loader-margin-notes text {
+    opacity: 0.72;
+  }
+
+  .page-loader,
+  .page-loader.is-leaving {
+    transition: none;
+  }
+
   .reveal {
     opacity: 1;
     transform: none;
